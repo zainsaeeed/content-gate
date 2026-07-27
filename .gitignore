@@ -1,0 +1,29 @@
+# Pages you are auditing and the reports they generate stay on your machine.
+# Nothing a client gives you should ever reach a public repo.
+input/*
+!input/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Secrets. This tool needs none, and this is here so an accident stays local.
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+*service_account*.json
+
+# Local Claude Code overrides
+.claude/settings.local.json
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# There are no dependencies. If this folder appears, something is wrong.
+node_modules/
+package-lock.json
